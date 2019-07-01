@@ -1,4 +1,4 @@
-# Welcome to the Raspberry quick GUI framework!
+# Welcome to the Raspberry UI framework!
 
 ## Start
 Every user application has its own folder under **rberry/assets** folder. Application folder contains one file per every page (page_name.j) with complete page definition and one _meta.j file, that stores application configuration (for example menu, theme and so on).
