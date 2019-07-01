@@ -1,4 +1,6 @@
-# Welcome to the Raspberry UI framework!
+<p align="right"><img  width="50" src="https://github.com/pj1985/rberry/blob/master/rberry_mid.png"></p>
+ 
+# Welcome to the Raspberry UI framework! 
 
 ## Start
 Every user application has its own folder under **rberry/assets** folder. Application folder contains one file per every page (page_name.j) with complete page definition and one _meta.j file, that stores application configuration (for example menu, theme and so on).
