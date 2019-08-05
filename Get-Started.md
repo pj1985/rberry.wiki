@@ -31,4 +31,5 @@ Framework also utilize several js libraries, that are included withing project s
 * * /ui/css/* - bootstrap css files 
 * * /ui/fonts/* - specific fonts (ttf files)
 * * /ui/images/* - image files
-* * /ui/js/type.js - 
+* * /ui/js/* - Screen creator javascript files
+* * /ui/js/type.js - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
