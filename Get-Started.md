@@ -12,3 +12,7 @@ Rberry uses several javascript libraries, that can be accessed from CDN (by defa
 Paths to libraries are stored in /rberry/app/config.ini
 
 Framework also utilize several js libraries, that are included withing project structure and lightweight PHP Fat Free Framework (https://fatfreeframework.com/3.6/home)
+
+# Configuration
+
+## Framework Structure
