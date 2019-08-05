@@ -16,3 +16,19 @@ Framework also utilize several js libraries, that are included withing project s
 # Configuration
 
 ## Framework Structure
+* /rberry
+* * /app/gen_gui.php - core php framework code used for generating pages
+* * /app/gen_common.php - common functions (logging, DB connection, error handling), that can be changed based on integration or running environment (specific DB)
+* * /app/routes.ini - PHP routes for Screen creator and running application
+* * /app/config.ini - Framework configurations - paths, DB connections, ..
+* * /app/admin.php - authorization/authentification functions
+* * /assets/* - 1 folder = 1 application. Application subfolder stores screen configurations in JSON format. 
+* * /db/sql/* - SQL templates for various database systems
+* * /lib/* - included libraries
+* * /logs/* - log files
+* * /tmp/* - runtime temporary files
+* * /ui/* - Core htm templates for screen creator and general part of the screens (standard headers, javascripts, ..)
+* * /ui/css/* - bootstrap css files 
+* * /ui/fonts/* - specific fonts (ttf files)
+* * /ui/images/* - image files
+* * /ui/js/type.js - 
