@@ -216,12 +216,43 @@ Page configuration contains several parts:
 	- cass - custom page css
 	- category - form, report, detail, dashboard
 	- desc - page description
-4. before - contains two sections - Process, Check
+4. before - contains two sections 
+	- Process
+		- type - SQL/JS
+		- desc 
+		- code 
+		- mapping - comma separated list of elements used as output from SQL (for select statements)
+		- binds - comma separated list of elements binded to SQL/JS
+	- Check
+		- type - SQL/JS
+		- level - info, warning, danger
+		- message - error message shown on the screen
+		- el - comma separated list of elements, that should be mentioned in the message
+		- desc - description
+		- code 
 5. page - contains page element tree
 6. after - contains two sections - Check, Process
+	- Process
+		- type - SQL/JS
+		- button - only execute if button (ID) is pressed
+		- desc 
+		- code 
+		- binds - comma separated list of elements binded to SQL/JS
+	- Check
+		- type - SQL/JS
+		- button - only execute if button (ID) is pressed
+		- level - info, warning, danger
+		- message - error message shown on the screen
+		- el - comma separated list of elements, that should be mentioned in the message
+		- desc - description
+		- code 
+		
+Page element tree (under page section) contains list of all elements and "sort" array that contains ordering of the elements on top level. Every element contains information about his parent div (parameter "parent") or "Start" if the element is on the top level (start of the tree). Div element types can contain other elements (also another divs) and every div element contain its own "sort" array, which contains ordering of the child elements. From the tree point of view - div elements represent nodes (top node is Start) and other element types are leaves. Rendering of the page is done in the order of the page tree (from top to bottom).
 
 ## CSS and Style
-	
+
+
+
 # Usage
 ## Create Application
 To create new application (set of pages with specific menu and style) you need to create new folder in /assets folder (for example demo). Here you need to create application configuration file _meta.j with at least application name (app_name) and used theme (theme). You can change both later via Screen Creator (folder name can't be changed via screen creator). You can access screen creator for new application with url: http://yourhost/rberry/demo/edit (demo is name of the created folder).<br>
