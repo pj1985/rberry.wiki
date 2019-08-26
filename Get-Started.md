@@ -249,8 +249,357 @@ Page configuration contains several parts:
 		
 Page element tree (under page section) contains list of all elements and "sort" array that contains ordering of the elements on top level. Every element contains information about his parent div (parameter "parent") or "Start" if the element is on the top level (start of the tree). Div element types can contain other elements (also another divs) and every div element contain its own "sort" array, which contains ordering of the child elements. From the tree point of view - div elements represent nodes (top node is Start) and other element types are leaves. Rendering of the page is done in the order of the page tree (from top to bottom).
 
-## CSS and Style
+Example of the page configuration file:
+```
+{
+ "name": "form_city",
+ "template": "Simple",
+ "settings": {
+  "title": "Form City",
+  "permission": "",
+  "js": "",
+  "css": "",
+  "category": "form",
+  "desc": ""
+ },
+ "before": {
+  "Process": {
+   "get_id": {
+    "type": "SQL",
+    "desc": "Obtain ID",
+    "code": "select max(id_city)+1 as i_id from L_CITY",
+    "mapping": "i_id",
+    "binds": "",
+    "message": ""
+   }
+  },
+  "Check": {}
+ },
+ "page": {
+  "sort": [
+   "d_blaank",
+   "d_top"
+  ],
+  "d_top": {
+   "label": "",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "shadow",
+   "padding": "",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "border": "dark",
+   "border_radius": "rounded",
+   "template": "container",
+   "position": "",
+   "flex_align_items": "",
+   "flex_align_self": "",
+   "flex_justify_content": "",
+   "flex_grow": "",
+   "flex_direction": "column",
+   "flex": "Y",
+   "carausel_active": "",
+   "collapse_show": "",
+   "type": "div",
+   "sort": [
+    "d_center",
+    "d_bottom"
+   ],
+   "parent": "Start"
+  },
+  "d_bottom": {
+   "label": "",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "3",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "",
+   "flex_width": "25",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "border": "",
+   "border_radius": "",
+   "template": "btn-group",
+   "position": "",
+   "flex_align_items": "",
+   "flex_align_self": "",
+   "flex_justify_content": "",
+   "flex_grow": "",
+   "flex_direction": "",
+   "flex": "Y",
+   "carausel_active": "",
+   "collapse_show": "",
+   "type": "div",
+   "sort": [
+    "b_back",
+    "b_create"
+   ],
+   "parent": "d_top"
+  },
+  "i_key": {
+   "label": "Key",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "subtype": "text",
+   "placeholder": "",
+   "mandatory": "Y",
+   "type": "input text",
+   "parent": "d_center"
+  },
+  "i_name": {
+   "type": "input text",
+   "label": "Name",
+   "tooltip": "",
+   "mandatory": "Y",
+   "permission": "",
+   "parent": "d_center",
+   "padding": "2"
+  },
+  "i_valid_from": {
+   "label": "Valid From",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "subtype": "date",
+   "placeholder": "",
+   "mandatory": "N",
+   "type": "input text",
+   "parent": "d_center"
+  },
+  "i_valid_to": {
+   "label": "Valid To",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "subtype": "date",
+   "placeholder": "",
+   "mandatory": "N",
+   "type": "input text",
+   "parent": "d_center"
+  },
+  "d_blaank": {
+   "label": "",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "2",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "border": "",
+   "border_radius": "",
+   "template": "",
+   "position": "",
+   "flex_align_items": "",
+   "flex_align_self": "",
+   "flex_justify_content": "",
+   "flex_grow": "",
+   "flex_direction": "",
+   "flex": "Y",
+   "carausel_active": "",
+   "collapse_show": "N",
+   "type": "div",
+   "sort": [],
+   "parent": "Start"
+  },
+  "b_back": {
+   "label": "Back",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "color": "info",
+   "size": "",
+   "fa": "",
+   "action": "",
+   "goto_page": "report_city",
+   "mapping": [],
+   "refresh": "",
+   "click_js": "",
+   "modal": "",
+   "ignore_valid": "Y",
+   "type": "button",
+   "parent": "d_bottom"
+  },
+  "b_create": {
+   "label": "Create",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "color": "primary",
+   "size": "",
+   "fa": "",
+   "action": "goto",
+   "goto_page": "report_city",
+   "mapping": [],
+   "refresh": "",
+   "click_js": "",
+   "modal": "",
+   "ignore_valid": "N",
+   "type": "button",
+   "parent": "d_bottom"
+  },
+  "i_id": {
+   "label": "",
+   "label_class": "",
+   "col": "",
+   "small": "N",
+   "tooltip": "",
+   "margin": "",
+   "bg_color": "",
+   "shadow": "",
+   "padding": "2",
+   "flex_width": "",
+   "flex_height": "",
+   "float": "",
+   "class": "",
+   "show_if": "",
+   "show_if_txt": "",
+   "read_if": "",
+   "read_if_txt": "",
+   "permission": "",
+   "badge_text": "",
+   "badge_color": "",
+   "type": "input hidden",
+   "parent": "d_center"
+  }
+ },
+ "after": {
+  "Check": {
+   "check": {
+    "type": "SQL",
+    "level": "danger",
+    "btn": "b_create",
+    "message": "Name already exists",
+    "el": "i_name",
+    "desc": "",
+    "code": "select 1 from L_CITY where t_name = :i_name",
+    "binds": "i_name"
+   }
+  },
+  "Process": {}
+ }
+}
+```
 
+## CSS and Style
+HTM Templates for rendering pages using standard Bootstrap classes. Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
 
 
 # Usage
@@ -262,7 +611,38 @@ To create new application (set of pages with specific menu and style) you need t
  "app_name": "Demo" 
 }
 ```
+To setup general application settings click on the button in the top right corner of screen creator next to the page name. You can setup here:
+- **CSS Bootstrap File Name** - name of the file placed in the /rberry/ui/css folder. 
+- **Application Name** - Name of the application shown on the home page
+- **Use Login** - Enable or disable login for users. If enabled, you need to create usr table in the database (script stored in \rberry\db\sql). 
+- **Use Permissions** - Not used yet. 
+
+### Menu Configuration
+In the application configuration screen you can setup menu for home page and navigation toolbar. In the menu configuration you can set:
+- **Group** - "HOME" - Menu entry will be placed on the home screen as a card, "TOP" - Menu entry will be placed on the top navigation toolbar
+- **Menu** - Menu group in which menu entry will be shown
+- **Item** - Name of the menu entry
+- **Page** - Page name (file name without postfix)
+- **Permission** - Not used yet
+- **Icon** - Font-awesome class to show icon on the home page card
+- **Description** - Description text for the menu entry (shown on home page)
+
+
 ## Create Page
 To create new page open Screen Creator (http://yourhost/rberry/demo/edit demo is name of the application folder) in web browser, specify name for the page (top right corner of the screen creator) and you can start adding and configuring elements (see quick user guide https://github.com/pj1985/rberry/wiki/Quick-User-Guide for start). After adding elements on the page (inputs, buttons, tables,..) you can publish (save) page and run in run mode (button in the toolbar). 
-## Elements Configuration
 
+To setup basic page settings click on the 5th button in the toolbar of the Screen Creator. In the page settings, you can set:
+- **Page Title** - used as standard page title 
+- **Description** - used for documentation (shown in the card, when browsing pages in the Screen Creator)
+- **Page Category** - used for page categorization (there is also icon shown on the page card based on the category when browsing pages in Screen Creator)
+- **Permissions** - Not used yet
+- **Javascript** - Custom javascript rendered on the page
+- **CSS Style** - Custom css rendered on the page
+
+## Elements Configuration
+For creating new HTML elements right click on the respective place in the page tree in the right panel of the Screen Creator and choose element you would like to create. If you right click on the div, new element will be created inside this div. You can reorder elements (and divs with underlying elements) with drag and drop functionality (start drag on the icon next to the element). 
+
+If you want to configure specific element click on the element name in the page tree or double click directly on the rendered element in the page preview.
+
+### div ###
+Div represents standard HTML div tag and is main element for organizing other elements to specific layout
