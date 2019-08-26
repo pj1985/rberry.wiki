@@ -599,7 +599,7 @@ Example of the page configuration file:
 ```
 
 ## CSS and Style
-HTM Templates for rendering pages using standard Bootstrap classes. Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
+HTM Templates for rendering pages use standard Bootstrap classes. Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
 
 
 # Usage
