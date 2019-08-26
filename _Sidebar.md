@@ -1,0 +1,1 @@
+[Configuration](https://github.com/pj1985/rberry/wiki/Get-Started#configuration)
