@@ -9,7 +9,7 @@ Rberry uses several javascript libraries, that can be accessed from CDN (by defa
 * Font Awesome for icons (https://fontawesome.com/)
 * Bootstrap as frontend toolkit (https://getbootstrap.com/)
 
-Paths to libraries are stored in /rberry/app/config.ini
+Paths to libraries are stored in [/rberry/app/config.ini](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#basic-configuration)
 
 Framework also utilize several js libraries, that are included within project structure and lightweight PHP Fat Free Framework (https://fatfreeframework.com/3.6/home)
 
@@ -37,7 +37,7 @@ Framework also utilize several js libraries, that are included within project st
 	* /ui/js/type.js - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
 
 ## Basic Configuration
-For configuration of the framework, you need to modify only /app/config.ini file. To start working with framework and open screen creator, you need to configure at least database connection.
+For configuration of the framework, you need to modify only **/app/config.ini** file. To start working with framework and open screen creator, you need to configure at least [database connection](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#database-connection).
 
 * AUTOLOAD - path to framework PHP Core - you don't need to modify
 * DEBUG - debug level of the framework
@@ -84,7 +84,7 @@ SQL class supports following database engines:
 - Oracle (OCI) (you have to have driver installed and configured for php)
 - ODBC
 
-Example of connect string for MySQL:
+Example of connect string for MySQL stored in config.ini file:
 ```db="mysql:host=db.server.sk;port=3306;dbname=db_test"```
 
 ## Advanced Configuration and Customization 
@@ -640,9 +640,44 @@ To setup basic page settings click on the 5th button in the toolbar of the Scree
 - **CSS Style** - Custom css rendered on the page
 
 ## Elements Configuration
-For creating new HTML elements right click on the respective place in the page tree in the right panel of the Screen Creator and choose element you would like to create. If you right click on the div, new element will be created inside this div. You can reorder elements (and divs with underlying elements) with drag and drop functionality (start drag on the icon next to the element). 
+For creating new HTML elements right click on the respective place in the page tree in the right panel of the Screen Creator and choose element you would like to create. If you right click on the div, new element will be created inside this div. You can't change change element type after creating. You can reorder elements (and divs with underlying elements) with drag and drop functionality (start drag on the icon next to the element). 
 
-If you want to configure specific element click on the element name in the page tree or double click directly on the rendered element in the page preview.
+If you want to open configuration for specific element click on the element name in the page tree or double click directly on the rendered element in the page preview.
+
+![Screen](https://github.com/pj1985/rberry/blob/master/scr2.png )
+
+The element configuration window (modal popup) contains header section where you define unique element ID and parent div (div elements can be reorganized only via drag&drop function in the page tree) and main area with element configuration organized in the tabs. Except common parameters, every element type contains different set of configurable parameters. 
+
+Some of the parameter text fields contain context menu helpers (right mouse button) with recommended values (for example for binding input parameters in SQL in mapping fields, recommending modal divs for buttons,..). Description for the parameters is shown always under parameter label.
+
+Parameters can have default values, that are automatically set for the new element. This can be modified in the element type configuration in **/rberry/ui/js/type.js** for every parameter.
+
+Some of the parameters, that are rendered as text (for example labels), can contain specific {{ i_input }} syntax for placing values from input elements. 
+
+### Colors Configuration ###
+
+For better styling reasons you can use only basic bootstrap color schema for coloring the components. If you want to change one of the color from the schema, create your own bootstrap template (css file) with custom colors. For more info see Bootstrap documentation (https://getbootstrap.com/docs/4.0/utilities/colors/)
+
+Basic colors:
+- primary
+- secondary
+- success
+- danger
+- warning
+- info
+- light
+- dark
+
+### Common Configuration ###
+There are several parameters, that can be set for all element types. Parameters, that can be set for all element types, are defined by **/rberry/ui/js/type.js** in section common and rendered (most of them) with **/rberry/ui/templates/common.htm**. 
+
+There are 4 type of parameters, that can be set for most of the elmenets:
+
+- **Common parameters** - general parameters like label, label class, small, tooltip, component shadow..
+- **Layout parameters** - layout parameters for elements like padding, margin and how they are placed within the flex system (aligning, stretching,..)
+- **Render conditions** - you can define conditions (SQL or javascript types) for rendering the compoment or setting the compomenet to be read only.
+- **Badge** - many elements can have badge (small notificaiton icon with info) to show some value. Here you can set text (you can use input replace syntax - {{ i_input }}) and color for this.
 
 ### div ###
-Div represents standard HTML div tag and is main element for organizing other elements to specific layout
+ 
+Div represents standard HTML div and is main element for organizing other elements to specific layout. 
