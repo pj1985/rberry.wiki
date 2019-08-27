@@ -16,25 +16,25 @@ Framework also utilize several js libraries, that are included within project st
 # Configuration
 
 ## Framework Structure
-* /rberry
-	* /app/gen_gui.php - core php framework code used for generating pages
-	* /app/gen_common.php - common functions (logging, DB connection, error handling), that can be changed based on integration or running environment (specific DB)
-	* /app/routes.ini - PHP routes for Screen creator and running application
-	* /app/config.ini - Framework configurations - paths, DB connections, ..
-	* /app/admin.php - authorization/authentification functions
-	* /assets/* - 1 folder = 1 application. Application subfolder stores screen configurations in JSON format. 
-	* /db/sql/* - SQL templates for various database systems
-	* /lib/* - included libraries
-	* /logs/* - log files
-	* /tmp/* - runtime temporary files
-	* /ui/* - Core htm templates for screen creator and general part of the screens (standard headers, javascripts, ..)
-	* /ui/css/* - bootstrap css files 
-	* /ui/templates/* - UI component templates (for buttons, inputs, tables..)
-	* /ui/fonts/* - specific fonts (ttf files)
-	* /ui/images/* - image files
-	* /ui/js/gs.js - Screen creator javascript code
-	* /ui/js/help.js - Help text for Screen Creator
-	* /ui/js/type.js - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
+ * **/rberry**
+	* **/app/gen_gui.php** - core php framework code used for generating pages
+	* **/app/gen_common.php** - common functions (logging, DB connection, error handling), that can be changed based on integration or running environment (specific DB)
+	* **/app/routes.ini** - PHP routes for Screen creator and running application
+	* **/app/config.ini** - Framework configurations - paths, DB connections, ..
+	* **/app/admin.php** - authorization/authentification functions
+	* **/assets/** - 1 folder = 1 application. Application subfolder stores screen configurations in JSON format. 
+	* **/db/sql/** - SQL templates for various database systems
+	* **/lib/** - included libraries
+	* **/logs/** - log files
+	* **/tmp/** - runtime temporary files
+	* **/ui/** - Core htm templates for screen creator and general part of the screens (standard headers, javascripts, ..)
+	* **/ui/css/** - bootstrap css files 
+	* **/ui/templates/** - UI component templates (for buttons, inputs, tables..)
+	* **/ui/fonts/** - specific fonts (ttf files)
+	* **/ui/images/** - image files
+	* **/ui/js/gs.js** - Screen creator javascript code
+	* **/ui/js/help.js** - Help text for Screen Creator
+	* **/ui/js/type.js** - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
 
 ## Basic Configuration
 For configuration of the framework, you need to modify only **/app/config.ini** file. To start working with framework and open screen creator, you need to configure at least [database connection](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#database-connection).
@@ -90,7 +90,7 @@ Example of connect string for MySQL stored in config.ini file:
 ## Advanced Configuration and Customization 
 
 ### Framework Common
-Database connection, logging and error handling is placed in a simple gen_common class (/app/gen_common.php). You can modify or enhance this file, if you prefer specific features for database connections (sessions, authorization type, PDO parameters..). SQL class from F3 (fatfreeframework) is used, which is basically superset of the PHP PDO class, so you can utlizie the functions and options of the standard PDO driver (for more info about database connection see F3 help: https://fatfreeframework.com/3.6/sql). Log files are stored (standard for F3) in /logs/ folder and files are created per day (one file for all applications). If you want to change the structure of the log, you can modify gen_common->wlog function. gen_common->error function is standard general error handler for framework (if page generation crash).
+Database connection, logging and error handling is placed in a simple gen_common class (**/app/gen_common.php**). You can modify or enhance this file, if you prefer specific features for database connections (sessions, authorization type, PDO parameters..). SQL class from F3 (fatfreeframework) is used, which is basically superset of the PHP PDO class, so you can utlizie the functions and options of the standard PDO driver (for more info about database connection see F3 help: https://fatfreeframework.com/3.6/sql). Log files are stored (standard for F3) in /logs/ folder and files are created per day (one file for all applications). If you want to change the structure of the log, you can modify **gen_common->wlog** function. **gen_common->error** function is standard general error handler for framework (if page generation crash).
 	
 ### Routes
 **/app/routes.ini** file contains framework routing. Here you can find 3 sections:
@@ -139,13 +139,13 @@ You can easily enhance or change page rendering with changing element configurat
  
 For every parameter you can define how it will be shown in Screen Creator:
 
-- type - type of field for attribute configuration : text, textarea, select, table, color
-- label - label for field
-- tooltip - text defined as help for the configuration
-- mandatory - Y/N mandatory field
-- default - default value for field
-- tab - in which tab of Screen creator screen the field will be shown
-- helper - context helper (right click) defined for the field: context-input, context-button, context-page, context-css-text, context-css-flex, context-permission, context-fa, context-element, context-modal
+- **type** - type of field for attribute configuration : text, textarea, select, table, color
+- **label** - label for field
+- **tooltip** - text defined as help for the configuration
+- **mandatory** - Y/N mandatory field
+- **default** - default value for field
+- **tab** - in which tab of Screen creator screen the field will be shown
+- **helper** - context helper (right click) defined for the field: context-input, context-button, context-page, context-css-text, context-css-flex, context-permission, context-fa, context-element, context-modal
 
 **2. Element Template** 
 GUI templates for elements are stored in **/ui/temlates** folder. The Raspberry framework renders pages from templates using configuration defined for pages (based on the type.js element prototypes). Fat-Free templating engine is used, so you can use any syntax in the documentation: https://fatfreeframework.com/3.6/views-and-templates
@@ -654,7 +654,7 @@ Parameters can have default values, that are automatically set for the new eleme
 
 Some of the parameters, that are rendered as text (for example labels), can contain specific {{ i_input }} syntax for placing values from input elements. 
 
-### Colors Configuration ###
+## Colors Configuration ##
 
 For better styling reasons you can use only basic bootstrap color schema for coloring the components. If you want to change one of the color from the schema, create your own bootstrap template (css file) with custom colors. For more info see Bootstrap documentation (https://getbootstrap.com/docs/4.0/utilities/colors/)
 
@@ -668,7 +668,7 @@ Basic colors:
 - light
 - dark
 
-### Common Configuration ###
+## Common Configuration ##
 There are several parameters, that can be set for all element types. Parameters, that can be set for all element types, are defined by **/rberry/ui/js/type.js** in section common and rendered (most of them) with **/rberry/ui/templates/common.htm**. 
 
 There are 4 type of parameters, that can be set for most of the elmenets:
@@ -678,6 +678,149 @@ There are 4 type of parameters, that can be set for most of the elmenets:
 - **Render conditions** - you can define conditions (SQL or javascript types) for rendering the compoment or setting the compomenet to be read only.
 - **Badge** - many elements can have badge (small notificaiton icon with info) to show some value. Here you can set text (you can use input replace syntax - {{ i_input }}) and color for this.
 
-### div ###
+## div ##
  
-Div represents standard HTML div and is main element for organizing other elements to specific layout. 
+Div represents standard HTML div and is main element for organizing other elements to specific layout. Div is only element, that can be used as node in the page tree (can have child elements). 
+
+There are several templates of div:
+
+- **jumbotron** - standard Bootstrap [Jumbotron](https://getbootstrap.com/docs/4.0/components/jumbotron/). It serves as big box for calling extra attention for content or information
+- **card** - small container with specific header
+- **form-group** - container for grouping several inputs together
+- **form-row** - grid system for organizing inputs in the container
+- **container/container-fluid** - standard container for storing other elements
+- **list-group** - container for organizing elements in list
+- **btn-group** - container for organizing buttons
+- **modal** - specific type of div to create modal window.
+- **carousel/carousel-item** - specific divs for creating sliding containers
+- **collapse** - collapsible container useful when you want to hide and show content. You can set, if the collapsible div is by default collapsed in the **"Custom"** tab with **"Collapse default show"** parameter
+ 
+### Modal Window ###
+If you want to create a modal window you need to create specific div with **"modal"** template. You can place him anywhere in the page tree, because everything inside this div will be only visible in the specific modal popup after button click (or manual modal show). When you have modal div in your page tree, you can start placing other elements (divs, inputs, ..) into the div subtree to create the content of the modal popup window. 
+
+To open a modal window, you need a button, where you can set action type to **"modal"** and in the **"Open Modal DIV"** parameter place ID of the modal div (you can use context menu helper with right click on the text field).
+
+### Carousel Region ###
+You can create sliding regions (divs) with carousel template. First you need to create in your page tree one div with **"carousel"** template. Then you can create several child divs with **"carousel-item"** templates. One of the carousel item divs should be set as default active (will be shown as first on the page load) in the **"Custom"** tab in **"Carousel active"** parameter. Carousel div should contain only carousel-item divs as child nodes.
+
+### Layout ###
+Div elements are main elements for creating page layout and organizing other elements. You can set parameters under **"Layout"** tab to configure the behavior of the div element and it's child elements. To understand the flex attributes of the Bootstrap see [Documentation](https://getbootstrap.com/docs/4.3/utilities/flex/). 
+
+## button ##
+
+Element for creating buttons. You can set custom buttom parameters (in addition to common parameters) like button color (using [Bootstrap color schema](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#colors-configuration) in **"Common"** section. 
+
+You can set 3 main types of actions for button (you can add others with javascripts) after click:
+
+1. **goto** - submit page and goto specified page after processes and checks are executed (After part defined in the page configuration. [more](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#page-render-lifecycle) ). If you want to stay on same page (with inputs maintained) put . in **"Goto page"** parameter. To go to other page withing application set the name of the page (page file name without postfix) in the **"Goto page"** parameter. If you want to push some parameters to other page remap parameters in the **"Parameter mapping"** table. 
+2. **refresh** - you can refresh data in table, chart, progress and data card elements. You can put comma separated list of elements (ID) in the **"Refresh Element"**.
+3. **modal** - open a modal window specified in the **"Open Modal DIV"**. You can also specify **"Refresh Element"** list to refresh specific elements together with modal open.
+
+If you want to create custom action, you can put the javascript code in the **"On Click"** text area. This will be executed on the on click event.
+
+By default, after button click all general validations (not configured on the specific element) and mandatory checks (for inputs, that are set as mandatory) are executed. If you want to skip these (for example for back buttons), set **"Ignore general validations"** to Y. Validations specified directly on this element will be executed always.
+
+## input ## 
+
+Inputs are (like in html) elements to transport values between client and server. Input elements can be referenced as bind variables in the SQL queries for example in before/after processes and checks, data queries (for tables, charts,..) or mapping variables for before process (load data into elements). 
+
+By default, pages are submited as POST action, so no values are visible in the URL. If you want to set some value in the URL (GET method), set **"GET Allowed"** in **"Common"** tab to Y. You can set the value for such input in URL: page?i_parameter=value.
+
+There are 4 types of input elements:
+
+### input text ###
+
+Standard one row text field. You can set subtype of the text field (text, number, date,..) to help browser and user type of values, that can be entered. You can set text field as mandatory (**"Common"** tab). 
+
+### input textarea ###
+Multi-row text area field. You can set number of rows in **"Common"** section.
+
+### input select ###
+Select one value input. You have two options ("Subtype of field") to set the values in the list:
+
+- **list** - in the values you will specify all options with syntax: **label1:value1,label2:value2**
+- **sql** - you specify sql query, that will return two columns - label and value
+
+**"label"** is shown in the screen and **"value"** is the value set in the input element as selected value.
+
+You can add empty option (NULL value) by setting **"Add NULL"** parameter in the **"Common"** tab.
+
+### input hidden ###
+Hidden input is not visible on the page screen but is rendered as "hidden" input type html element. You can create hidden inputs if you need to store values, but you don't need to modify them or show them on the form. You can still show values from hidden inputs on some text parameters (like labels, text in the text element,..) when refrencing hem with replace syntax {{ i_input }}, where such input will be replaced with respective value.
+
+## text ##
+Text element is simple element to present text. You can enhance text with values from the inputs by using replace syntax {{ i_input }}.
+
+## md_to_html ##
+This is specific version of text element, where you can use MD syntax and this will be autatically rendered using markdown engine implemented in [Fat-Free framework](https://fatfreeframework.com/3.6/markdown) to html. To see available syntax see [Markdown documentation](https://daringfireball.net/projects/markdown/syntax)
+
+## html ##
+This is specific version of text element, where you can use HTML syntax.
+
+## table ##
+Table is one of the data element (element, that can load data from database), that renders results from database query into html table. The main configuration section for table is **"Data"** tab, where you specify SQL statement and define columns.
+
+You can place SQL query in the text area parameter **"SQL"** together with bind variables (syntax :i_input) that you explicitly specify in comma separated format in the **"binds"** text area (you can use right click to recommend the inputs). SQL statements should be without "order by" clause. Easy way to prepare SQL statemnt (together with columns) is to open the SQL Workbench (7th button in the toolbar), select the table element ID from dropdown (table element must exists and contain at least some text in SQL) and prepare the query in the text area. When you execute the statement, you will obtain results in the table with two headers - DB column name and recommended label. You can change the label direclty here (if you want to ignore it, put "." as the label). You can test queries also with bind variables. When you finished working on the SQL you can store it (together with column and label definitions) by clicking on the arrow button next to dropdown list.
+
+In the column definition (**"Data"->"Columns"**) you can configure:
+
+- **column** - name of the DB column as is returned by SQL statement. You can get names automatically from query result in the SQL Workbench
+- **label** - rendered column header in the page
+- **page** - you can put name of the page (file name without postfix), if you want to create link to other page on this column. 
+- **parameter** - you can specify parameter name in target page (if the page is set) or input element in the page when using select into function
+- **value** constant value, that will replace the value from data. This can be used, if the column is link and you want to place label on the link rather then column value (for example "edit" label)
+- **icon** - FA class, that will be used in button, that will replace value from database
+- **class** -  CSS class used to style the column (or component if selected)
+- **component** - value from the column will be rendered as component:
+	- **FA** - value returned from the query result will be rendered as font awesome icon
+	- **PROGRESS** - value returned from the query result should be numeric value between 0-100 and will be rendered as progress bars
+	- **YN** - value returned from the query result should have values Y or N and will be rendered as icon
+	- **BADGE** - value will be placed in badge (style defined in class)
+	- **HIGHLIGHT** - value should be color (primary, secondary, warning, danger,..) to highlight row. Column is not visible in table.
+	- **CHART_LINE** - value should be comma separated list of numbers (example:13,4,5)
+	- **CHART_PIE** - value should be comma separated list of numbers. Colors are assigned based on position in the list (primary, secondary,..)
+	- **LONG** - long texts are shortened. Full text is in tooltip.
+	
+You can create input element from table by putting value (name of the DB column) into **"Input column"** parameter (**"Data"** tab). When filled, check button appears as first column in table and element can be used as standard input (for example as bind variable).
+
+You can set several specific parameters in **"Table"** tab:
+
+- **Rows per page** - if set, not all rows will be rendered in the table, but paging will be used on the table with specified number of records per page
+- **Sortable** - if set, column headers will contain arrows to order query result in ascending or descending order
+- **Autoload data** - if set, data is automatically loaded into table on page load. If not set, you need to trigger refresh with button to load data.
+- **Select into** - Rows will have button to store row values to input parameters specified in columns->parameter. Value is Font awesome class for icon.
+- **Select into - hide modal** - Hide modal windows after click on the row button
+
+You can change responsivness (responsive or specific table size) in the **"Common"->"Table Responsive"** parameter
+
+## data-card ##
+
+Data card is one of the data element (element, that can load data from database), that renders results from database query into name-value lines. The main configuration section is **"Data"** tab, where you specify SQL statement and define columns.
+
+You can set SQL statement and define column same way as [for table](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#table) except links configuration (goto page or select into).
+
+You can specify parameters for lines in the **"Lines"** tab:
+- **Justify Lines** - justify label and values in the line (common value is between and around)
+- **Line Classes** - you can specify class for lines
+
+## progress ##
+
+Progress is one of the data element (element, that can load data from database), that renders results from database query into progress bar. The main configuration section is **"Data"** tab, where you specify SQL statement. SQL statement can contain bind variables, that are explicitly specified in comma separated list in **"Binds"** text area. 
+
+You can set autorefresh for progress bar in **"Auto Refresh (in sec)"** parameter.
+
+## chart ##
+
+Chart is one of the data element (element, that can load data from database), that renders results from database query into chart using chart.js charting library. The main configuration section is **"Dataset"** tab, where you specify SQL statement (only one dataset at the moment). SQL statement can contain bind variables, that are explicitly specified in comma separated list in **"Chart"->"Binds"** text area. 
+
+You can set autorefresh for progress bar in **"Auto Refresh (in sec)"** parameter.
+
+The subtype of the chart is set in the **"Common"->"Chart Type"**, where you can set:
+
+- line
+- bar
+- pie
+- horizontal bar
+- doughnut
+- radar
+- polar area
