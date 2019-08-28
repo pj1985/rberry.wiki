@@ -10,7 +10,7 @@ Raspberry is low-code/configuration framework for creating responsive web fronte
 Main goal of the Raspberry is to create UI very fast and with as little code (or configuration) as possible. Framework can be used for fast prototyping or for creating rich user interface for various database tools.
 
 * [Installation and Configuration](https://github.com/pj1985/rberry/wiki/Get-Started) 
-* [Quick User Guide](https://github.com/pj1985/rberry/wiki/Quick-User-Guide)
+* [Usage](https://github.com/pj1985/rberry/wiki/Get-Started#usage)
 
 # Support
 Support available via GitHub Issues. 
