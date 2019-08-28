@@ -16,7 +16,7 @@ Framework also utilize several js libraries, that are included within project st
 # Configuration
 
 ## Quick Start
-To start using Raspberry after [installation](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#Installation) go to /rberry/assets and [create new application](https://github.com/pj1985/rberry/wiki/Get-Started#create-application).
+To start using Raspberry after [installation](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#Installation) go to /app/config.ini file and [configure database connection](https://github.com/pj1985/rberry/wiki/Get-Started#database-connection). Then go to /rberry/assets and [create new application](https://github.com/pj1985/rberry/wiki/Get-Started#create-application).
 
 To access screen creator for application (for example "demo") you can open browser and enter http://yourhost.com/rberry/demo/edit. "demo" part in the url is name of the folder (application name) in the rberry/assets.
 
