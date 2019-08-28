@@ -611,6 +611,8 @@ To create new application (set of pages with specific menu and style) you need t
  "app_name": "Demo" 
 }
 ```
+![Application Configuration](https://github.com/pj1985/rberry/blob/master/wiki_img/app_config.png)
+
 To setup general application settings click on the button in the top right corner of screen creator next to the page name. You can setup here:
 - **CSS Bootstrap File Name** - name of the file placed in the /rberry/ui/css folder. 
 - **Application Name** - Name of the application shown on the home page
