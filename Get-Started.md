@@ -118,7 +118,9 @@ Database connection, logging and error handling is placed in a simple gen_common
 
 You can easily enhance or change page rendering with changing element configurations and its template. There are 2 main parts you need to change to modify the way, how the page is rendered.
 
-**1. Element metadata** - defines, what can be configured via screen creator. It basically describes the parameter names and its type (how it is presented in Screen Creator - text, textarea, select,..). This can be defined in **/ui/js/type.js** file. In this file you will find common part - these are parameters, that can be configured for every element - and specific elements (for example table, text, button,..). For every element type (or common) there are parameters, that can be set in configuration (and shown in Screen Creator for configuration). Here you can add new parameter prototype, that can be later used in template.
+**1. Element metadata** - defines, what can be configured via screen creator. It basically describes the parameter name and its type (how it is presented in Screen Creator - text, textarea, select,..). This can be defined in **/ui/js/type.js** file. In this file you will find common part - these are parameters, that can be configured for every element - and specific elements (for example table, text, button,..). 
+
+You can add new parameter prototype **/ui/js/type.js** file for existing element type or create whole new element type.
 
 **Example of "text" element type in type.js file:** <br>
 ```
@@ -164,9 +166,9 @@ For every parameter you can define how it will be shown in Screen Creator:
 - **helper** - context helper (right click) defined for the field: context-input, context-button, context-page, context-css-text, context-css-flex, context-permission, context-fa, context-element, context-modal
 
 **2. Element Template** 
-GUI templates for elements are stored in **/ui/temlates** folder. The Raspberry framework renders pages from templates using configuration defined for pages (based on the type.js element prototypes). Fat-Free templating engine is used, so you can use any syntax in the documentation: https://fatfreeframework.com/3.6/views-and-templates
+HTM templates for elements are stored in **/ui/temlates** folder. The Raspberry framework renders pages from templates using configuration defined for pages (based on the type.js element prototypes) in /assets/"application"/"page".j files. Fat-Free templating engine is used, so you can use any syntax in the documentation of the F3 framework: https://fatfreeframework.com/3.6/views-and-templates
 
-For standard elements (not more complex like divs or tables) whole configuration is stored in @T_GUI object, so you can reference element parameters from this variable.
+For standard elements (not more complex like divs or tables) whole configuration is stored in @T_GUI object during page rendering from template, so you can reference element parameters from this variable to get configured value (from page.j file).
 
 Example:
 ```
@@ -197,11 +199,11 @@ Example of the template for text element:
 
 # General
 Raspberry framework has two main jobs to do:
-1. Renders pages based on the one-file page configuration (JSON format) from prepared templates.
-2. Helps user to easily prepare page configuration with Screen creator
+**1. Renders pages based on the one-file page configuration (JSON format) from prepared templates.**
+**2. Helps user to easily prepare page configuration with Screen creator**
 
 ## Page Render Lifecycle
-Page rendering in Raspberry has basically two modes - preview mode and run mode. Preview mode is GUI generated from templates without data and shown in part of the Screen creator. Run mode is live page rendering mode, where all data is loaded into components (tables, data cards, charts,..) and all processes and checks are fired. To access the page in live (run) mode, you can access URL: 
+Page rendering in Raspberry has basically two modes - preview mode and run mode. **Preview mode** is GUI generated from templates without data and shown in part of the Screen creator. **Run mode** is live page rendering mode, where all data is loaded into components (tables, data cards, charts,..) and all processes and checks are fired. To access the page in live (run) mode, you can access URL: 
 > http://yourhost/rberry/application/run/page_name.
 
 Run mode page rendering consists of several steps:
@@ -615,8 +617,9 @@ Example of the page configuration file:
 ```
 
 ## CSS and Style
-HTM Templates for rendering pages use standard Bootstrap classes. Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
+HTM Templates for rendering pages use standard Bootstrap classes (from version 4.3). Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
 
+Each application can use different bootstrap css file. You can set this in [application configurtion](https://github.com/pj1985/rberry/wiki/Get-Started#create-application) in Screen Creator or directly in _meta.j file in application folder (parameter "theme"). You can use different style (css file) for screen creator (page preview) and run mode.
 
 # Usage
 
@@ -685,7 +688,7 @@ In the application configuration screen you can setup menu for home page and nav
 
 
 ## Create Page
-To create new page open Screen Creator (http://yourhost/rberry/demo/edit demo is name of the application folder) in web browser, specify name for the page (top right corner of the screen creator) and you can start adding and configuring elements (see quick user guide https://github.com/pj1985/rberry/wiki/Quick-User-Guide for start). After adding elements on the page (inputs, buttons, tables,..) you can publish (save) page and run in run mode (button in the toolbar). 
+To create new page open Screen Creator (http://yourhost/rberry/demo/edit demo is name of the application folder) in web browser, specify name for the page (top right corner of the screen creator) and you can start adding and configuring elements. After adding elements on the page (inputs, buttons, tables,..) you can publish (save) page and run in run mode (button in the toolbar). 
 
 To setup basic page settings click on the 5th button in the toolbar of the Screen Creator. In the page settings, you can set:
 - **Page Title** - used as standard page title 
