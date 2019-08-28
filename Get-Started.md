@@ -200,8 +200,8 @@ Example of the template for text element:
 # General
 Raspberry framework has two main jobs to do:
 
-**1. Renders pages based on the one-file page configuration (JSON format) from prepared templates.**
-**2. Helps user to easily prepare page configuration with Screen creator**
+1. **Renders pages based on the one-file page configuration (JSON format) from prepared templates.**
+2. **Helps user to easily prepare page configuration with Screen creator**
 
 ## Page Render Lifecycle
 Page rendering in Raspberry has basically two modes - preview mode and run mode. **Preview mode** is GUI generated from templates without data and shown in part of the Screen creator. **Run mode** is live page rendering mode, where all data is loaded into components (tables, data cards, charts,..) and all processes and checks are fired. To access the page in live (run) mode, you can access URL: 
