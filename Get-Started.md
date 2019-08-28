@@ -15,26 +15,20 @@ Framework also utilize several js libraries, that are included within project st
 
 # Configuration
 
-## Framework Structure
- * **/rberry**
-	* **/app/gen_gui.php** - core php framework code used for generating pages
-	* **/app/gen_common.php** - common functions (logging, DB connection, error handling), that can be changed based on integration or running environment (specific DB)
-	* **/app/routes.ini** - PHP routes for Screen creator and running application
-	* **/app/config.ini** - Framework configurations - paths, DB connections, ..
-	* **/app/admin.php** - authorization/authentification functions
-	* **/assets/** - 1 folder = 1 application. Application subfolder stores screen configurations in JSON format. 
-	* **/db/sql/** - SQL templates for various database systems
-	* **/lib/** - included libraries
-	* **/logs/** - log files
-	* **/tmp/** - runtime temporary files
-	* **/ui/** - Core htm templates for screen creator and general part of the screens (standard headers, javascripts, ..)
-	* **/ui/css/** - bootstrap css files 
-	* **/ui/templates/** - UI component templates (for buttons, inputs, tables..)
-	* **/ui/fonts/** - specific fonts (ttf files)
-	* **/ui/images/** - image files
-	* **/ui/js/gs.js** - Screen creator javascript code
-	* **/ui/js/help.js** - Help text for Screen Creator
-	* **/ui/js/type.js** - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
+## Quick Start
+To start using Raspberry after [installation](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#Installation) go to /rberry/assets and [create new application](https://github.com/pj1985/rberry/wiki/Get-Started#create-application).
+
+To access screen creator for application (for example "demo") you can open browser and enter http://yourhost.com/rberry/demo/edit. "demo" part in the url is name of the folder (application name) in the rberry/assets.
+
+<img src="https://github.com/pj1985/rberry/blob/master/wiki_img/comp_creator.png">
+<p align="center"><b>Design page in Screen creator</b></p>
+
+To access user application (for example "demo") you can use http://yourhost.com/rberry/demo/run in your browser.
+
+<img src="https://github.com/pj1985/rberry/blob/master/wiki_img/comp_example.png">
+<p align="center"><b>Run the page in browser</b></p>
+
+If you use login screen in your application, you can also access http://yourhost.com/rberry/demo/login.
 
 ## Basic Configuration
 For configuration of the framework, you need to modify only **/app/config.ini** file. To start working with framework and open screen creator, you need to configure at least [database connection](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#database-connection).
@@ -86,6 +80,28 @@ SQL class supports following database engines:
 
 Example of connect string for MySQL stored in config.ini file:
 ```db="mysql:host=db.server.sk;port=3306;dbname=db_test"```
+
+## Framework Structure
+ * **/rberry**
+	* **/app/gen_gui.php** - core php framework code used for generating pages
+	* **/app/gen_common.php** - common functions (logging, DB connection, error handling), that can be changed based on integration or running environment (specific DB)
+	* **/app/routes.ini** - PHP routes for Screen creator and running application
+	* **/app/config.ini** - Framework configurations - paths, DB connections, ..
+	* **/app/admin.php** - authorization/authentification functions
+	* **/assets/** - 1 folder = 1 application. Application subfolder stores screen configurations in JSON format. 
+	* **/db/sql/** - SQL templates for various database systems
+	* **/lib/** - included libraries
+	* **/logs/** - log files
+	* **/tmp/** - runtime temporary files
+	* **/ui/** - Core htm templates for screen creator and general part of the screens (standard headers, javascripts, ..)
+	* **/ui/css/** - bootstrap css files 
+	* **/ui/templates/** - UI component templates (for buttons, inputs, tables..)
+	* **/ui/fonts/** - specific fonts (ttf files)
+	* **/ui/images/** - image files
+	* **/ui/js/gs.js** - Screen creator javascript code
+	* **/ui/js/help.js** - Help text for Screen Creator
+	* **/ui/js/type.js** - File with element template configuration. File stores metadata for screen creator - which parameters can be set for elements in screen creator
+
 
 ## Advanced Configuration and Customization 
 
