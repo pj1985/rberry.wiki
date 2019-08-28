@@ -12,7 +12,7 @@ If you use login screen in your application, you can also access http://yourhost
 
 ## Screen Creator
 Screen creator is page configurator for Raspberry framework. User can organize and configure UI components like inputs, tables, buttons on page with live preview. Preview is without data querying, so user doesn't need all objects accessible in the database. Screen creator doesn't automatically save work to server or file, you need to publish configuration or download (and later import) configuration in the file. If you refresh browser window all work is lost (and you need to load new configuration or start from template).
-![](https://github.com/pj1985/rberry/blob/master/screen.png)
+![](https://github.com/pj1985/rberry/blob/master/wiki_img/screen_creator.png)
 
 ### Top Toolbar
 
