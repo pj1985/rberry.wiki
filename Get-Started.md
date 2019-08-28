@@ -199,6 +199,7 @@ Example of the template for text element:
 
 # General
 Raspberry framework has two main jobs to do:
+
 **1. Renders pages based on the one-file page configuration (JSON format) from prepared templates.**
 **2. Helps user to easily prepare page configuration with Screen creator**
 
@@ -619,7 +620,7 @@ Example of the page configuration file:
 ## CSS and Style
 HTM Templates for rendering pages use standard Bootstrap classes (from version 4.3). Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
 
-Each application can use different bootstrap css file. You can set this in [application configurtion](https://github.com/pj1985/rberry/wiki/Get-Started#create-application) in Screen Creator or directly in _meta.j file in application folder (parameter "theme"). You can use different style (css file) for screen creator (page preview) and run mode.
+Each application can use different bootstrap css file. You can set this in [application configuration](https://github.com/pj1985/rberry/wiki/Get-Started#create-application) in Screen Creator or directly in _meta.j file in application folder (parameter "theme"). You can use different style (css file) for screen creator (page preview) and run mode.
 
 # Usage
 
