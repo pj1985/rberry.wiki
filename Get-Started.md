@@ -20,12 +20,12 @@ To start using Raspberry after [installation](https://github.com/pj1985/rberry/w
 
 To access screen creator for application (for example "demo") you can open browser and enter http://yourhost.com/rberry/demo/edit. "demo" part in the url is name of the folder (application name) in the rberry/assets.
 
-<img src="https://github.com/pj1985/rberry/blob/master/wiki_img/comp_creator.png">
+<img src="https://github.com/pj1985/rberry/blob/master/docs/img/comp_creator.png">
 <p align="center"><b>Design page in Screen creator</b></p>
 
 To access user application (for example "demo") you can use http://yourhost.com/rberry/demo/run in your browser.
 
-<img src="https://github.com/pj1985/rberry/blob/master/wiki_img/comp_example.png">
+<img src="https://github.com/pj1985/rberry/blob/master/docs/img/comp_example.png">
 <p align="center"><b>Run the page in browser</b></p>
 
 If you use login screen in your application, you can also access http://yourhost.com/rberry/demo/login.
@@ -626,7 +626,7 @@ Each application can use different bootstrap css file. You can set this in [appl
 
 ## Screen Creator
 Screen creator is page configurator for Raspberry framework. User can organize and configure UI components like inputs, tables, buttons on page with live preview. Preview is without data querying, so user doesn't need all objects accessible in the database. Screen creator doesn't automatically save work to server or file, you need to publish configuration or download (and later import) configuration in the file. If you refresh browser window all work is lost (and you need to load new configuration or start from template).
-![](https://github.com/pj1985/rberry/blob/master/wiki_img/screen_creator.png)
+![](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator.png)
 
 ### Top Toolbar
 
@@ -669,7 +669,7 @@ To create new application (set of pages with specific menu and style) you need t
  "app_name": "Demo" 
 }
 ```
-![Application Configuration](https://github.com/pj1985/rberry/blob/master/wiki_img/app_config.png)
+![Application Configuration](https://github.com/pj1985/rberry/blob/master/docs/img/app_config.png)
 
 To setup general application settings click on the button in the top right corner of screen creator next to the page name. You can setup here:
 - **CSS Bootstrap File Name** - name of the file placed in the /rberry/ui/css folder. 
