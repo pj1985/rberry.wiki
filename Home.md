@@ -1,5 +1,5 @@
 <p align="right">
-  <img  width="150" src="https://github.com/pj1985/rberry/blob/master/rberry_mid.png">
+  <img  width="150" src="https://github.com/pj1985/rberry/blob/master/docs/img/rberry_mid.png">
 </p>
  
  
@@ -20,4 +20,8 @@ Copyright 2019 pj1985
 
 This project is licensed under the GPL http://www.gnu.org/licenses/gpl.txt
 
-Raspberry utilizes the Fat-Free PHP Framework (https://fatfreeframework.com)
+Raspberry utilizes and includes: 
+ - Fat-Free PHP Framework (https://fatfreeframework.com)
+ - Bootstrap Table (https://github.com/wenzhixin/bootstrap-table)
+ - localStorage (https://github.com/jaywcjlove/store.js)
+ - jquery-resizable-columns (https://github.com/dobtco/jquery-resizable-columns)
