@@ -266,6 +266,9 @@ Page configuration contains several parts:
 		- desc - description
 		- code 
 		
+![](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator9.png)
+<p align="center">Process configuration</p>
+		
 Page element tree (under page section) contains list of all elements and "sort" array that contains ordering of the elements on top level. Every element contains information about his parent div (parameter "parent") or "Start" if the element is on the top level (start of the tree). Div element types can contain other elements (also another divs) and every div element contain its own "sort" array, which contains ordering of the child elements. From the tree point of view - div elements represent nodes (top node is Start) and other element types are leaves. Rendering of the page is done in the order of the page tree (from top to bottom).
 
 Example of the page configuration file:
@@ -621,6 +624,9 @@ Example of the page configuration file:
 HTM Templates for rendering pages use standard Bootstrap classes (from version 4.3). Style of the components depends on the provided bootstrap css file (or css min file). You can build your css file directly in rberry\ui\css folder from scss or you can use online boostrap builder to generate css file (https://bootstrap.build/app)
 
 Each application can use different bootstrap css file. You can set this in [application configuration](https://github.com/pj1985/rberry/wiki/Get-Started#create-application) in Screen Creator or directly in _meta.j file in application folder (parameter "theme"). You can use different style (css file) for screen creator (page preview) and run mode.
+
+![](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator4.png)
+<p align="center">One screen configuration, various css templates</p>
 
 # Usage
 
