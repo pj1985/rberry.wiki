@@ -822,13 +822,13 @@ This is specific version of text element, where you can use HTML syntax.
 
 ## table ##
 
-![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator.png)
+![Screen](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator.png)
 
 Table is one of the data element (element, that can load data from database), that renders results from database query into html table. The main configuration section for table is **"Data"** tab, where you specify SQL statement and define columns.
 
 You can place SQL query in the text area parameter **"SQL"** together with bind variables (syntax :i_input) that you explicitly specify in comma separated format in the **"binds"** text area (you can use right click to recommend the inputs). SQL statements should be without "order by" clause. Easy way to prepare SQL statemnt (together with columns) is to open the SQL Workbench (7th button in the toolbar), select the table element ID from dropdown (table element must exists and contain at least some text in SQL) and prepare the query in the text area. When you execute the statement, you will obtain results in the table with two headers - DB column name and recommended label. You can change the label direclty here (if you want to ignore it, put "." as the label). You can test queries also with bind variables. When you finished working on the SQL you can store it (together with column and label definitions) by clicking on the arrow button next to dropdown list.
 
-![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator5.png)
+![Screen](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator5.png)
 
 In the column definition (**"Data"->"Columns"**) you can configure:
 
