@@ -707,7 +707,7 @@ For creating new HTML elements right click on the respective place in the page t
 
 If you want to open configuration for specific element click on the element name in the page tree or double click directly on the rendered element in the page preview.
 
-![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator8.png)
+![Screen](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator8.png)
 
 The element configuration window (modal popup) contains header section where you define unique element ID and parent div (div elements can be reorganized only via drag&drop function in the page tree) and main area with element configuration organized in the tabs. Except common parameters, every element type contains different set of configurable parameters. 
 
