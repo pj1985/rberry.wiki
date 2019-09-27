@@ -626,7 +626,7 @@ Each application can use different bootstrap css file. You can set this in [appl
 
 ## Screen Creator
 Screen creator is page configurator for Raspberry framework. User can organize and configure UI components like inputs, tables, buttons on page with live preview. Preview is without data querying, so user doesn't need all objects accessible in the database. Screen creator doesn't automatically save work to server or file, you need to publish configuration or download (and later import) configuration in the file. If you refresh browser window all work is lost (and you need to load new configuration or start from template).
-![](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator.png)
+![](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator2.png)
 
 ### Top Toolbar
 
@@ -678,8 +678,11 @@ To setup general application settings click on the button in the top right corne
 - **Use Permissions** - Not used yet. 
 
 ### Menu Configuration
+
+![Application Configuration](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator10.png)
+
 In the application configuration screen you can setup menu for home page and navigation toolbar. In the menu configuration you can set:
-- **Group** - "HOME" - Menu entry will be placed on the home screen as a card, "TOP" - Menu entry will be placed on the top navigation toolbar
+- **Group** - "HOME" - Menu entry will be placed on the home screen as a card, "TOP" - Menu entry will be placed on the top navigation toolbar, "LEFT" for left navigation menu
 - **Menu** - Menu group in which menu entry will be shown
 - **Item** - Name of the menu entry
 - **Page** - Page name (file name without postfix)
@@ -704,7 +707,7 @@ For creating new HTML elements right click on the respective place in the page t
 
 If you want to open configuration for specific element click on the element name in the page tree or double click directly on the rendered element in the page preview.
 
-![Screen](https://github.com/pj1985/rberry/blob/master/scr2.png )
+![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator8.png)
 
 The element configuration window (modal popup) contains header section where you define unique element ID and parent div (div elements can be reorganized only via drag&drop function in the page tree) and main area with element configuration organized in the tabs. Except common parameters, every element type contains different set of configurable parameters. 
 
@@ -818,9 +821,14 @@ This is specific version of text element, where you can use MD syntax and this w
 This is specific version of text element, where you can use HTML syntax.
 
 ## table ##
+
+![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator.png)
+
 Table is one of the data element (element, that can load data from database), that renders results from database query into html table. The main configuration section for table is **"Data"** tab, where you specify SQL statement and define columns.
 
 You can place SQL query in the text area parameter **"SQL"** together with bind variables (syntax :i_input) that you explicitly specify in comma separated format in the **"binds"** text area (you can use right click to recommend the inputs). SQL statements should be without "order by" clause. Easy way to prepare SQL statemnt (together with columns) is to open the SQL Workbench (7th button in the toolbar), select the table element ID from dropdown (table element must exists and contain at least some text in SQL) and prepare the query in the text area. When you execute the statement, you will obtain results in the table with two headers - DB column name and recommended label. You can change the label direclty here (if you want to ignore it, put "." as the label). You can test queries also with bind variables. When you finished working on the SQL you can store it (together with column and label definitions) by clicking on the arrow button next to dropdown list.
+
+![Screen](https://github.com/pj1985/rberry/blob/master/screen_creator5.png)
 
 In the column definition (**"Data"->"Columns"**) you can configure:
 
