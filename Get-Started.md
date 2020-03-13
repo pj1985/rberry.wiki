@@ -683,6 +683,14 @@ To setup general application settings click on the button in the top right corne
 - **Use Login** - Enable or disable login for users. If enabled, you need to create usr table in the database (script stored in \rberry\db\sql). 
 - **Use Permissions** - Not used yet. 
 
+### User Authentification
+
+You can enable simple user authentification for application in general application settings (enable Use Login). To use this feature, you need to create "usr" table in database accessible by DB user (create script in \rberry\db\sql). When the feature is enabled, created application require users to put login before accessing application pages. Users can also change their passwords. Passwords are stored encrypted in the database table "usr".
+
+#### Create new user
+When you want to create new user you need to insert new line into "usr" table with only user name (user_txt) filled and leave password (pwd_crypt) empty. User needs to go to to change password screen (from login screen) and change password (old password is same as user name). After changing password database column (pwd_crypt) is filled with encrypted password and user can login to application. Same approach is for resetting password - update column pwd_crypt with null and user can change password trough application (old password is then same as user name).
+
+
 ### Menu Configuration
 
 ![Application Configuration](https://github.com/pj1985/rberry/blob/master/docs/img/screen_creator10.png)
