@@ -4,6 +4,7 @@
 ## [Usage](https://github.com/pj1985/rberry/wiki/Get-Started#usage) ##
 - [Screen Creator](https://github.com/pj1985/rberry/wiki/Get-Started#screen-creator)
 - [Create Application](https://github.com/pj1985/rberry/wiki/Get-Started#create-application)
+- [User Authentication](https://github.com/pj1985/rberry/wiki/Get-Started#user-authentication)
 - [Create Page](https://github.com/pj1985/rberry/wiki/Get-Started#create-page)
 - [Elements Configuration](https://github.com/pj1985/rberry/wiki/Get-Started#elements-configuration)
 ## [Elements](https://github.com/pj1985/rberry/wiki/Get-Started#elements-configuration) ###
