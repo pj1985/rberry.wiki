@@ -1,13 +1,17 @@
 # Installation
 ## Github
-Download or clone whole repository [Rberry](https://github.com/pj1985/rberry) and place in the htdocs (or similar folder on web server).
+Download or clone whole repository [Rberry](https://github.com/pj1985/rberry). Place content of the src folder into "rberry" folder (or other, but then you have to update paths in config.ini) in the htdocs (or similar folder on web server). Rename app/config.ini.example to config.ini and update accordingly. Rename .htaccess.example to .htaccess and update if neccessary. 
 
 ## Dependencies
-Raspberry framework requires Apache (or other web server with PHP) with PHP 7 installed and enabled. 
+Raspberry framework requires Apache (or other web server with PHP) with PHP 7 installed and enabled. You can use for example [xampp](https://www.apachefriends.org/index.html) as your environment. 
 Rberry uses several javascript libraries, that can be accessed from CDN (by default provided in config file) or you can download and installed locally:
-* Chart JS (https://www.chartjs.org/) for charts
-* Font Awesome for icons (https://fontawesome.com/)
-* Bootstrap as frontend toolkit (https://getbootstrap.com/)
+* [Chart JS](https://www.chartjs.org/) for charts
+* [Font Awesome for icons](https://fontawesome.com/)
+* [Bootstrap as frontend toolkit](https://getbootstrap.com/)
+* Cookie js
+* Table export
+* JSPDF debug
+* [Vis JS](https://almende.github.io/vis/)
 
 Paths to libraries are stored in [/rberry/app/config.ini](https://github.com/pj1985/rberry/wiki/Get-Started/_edit#basic-configuration)
 
