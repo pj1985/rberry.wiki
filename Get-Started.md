@@ -118,6 +118,12 @@ Database connection, logging and error handling is placed in a simple gen_common
 * Application routes - These are standard runtime routes, you don't need to modify these
 * Screen Createor routes - If you want to hide screen creator (you only want runtime mode), you can comment out these routes
 
+### Production - GUI only setup
+If you want to use Raspberry without Screen creator (development mode) the best way is to:
+* Open app/routes.ini and comment out all Screen Creator routes - this disables access to all Screen Creator screens and APIs
+* Remove all assets/*/hist folders with all development history
+* Update app/config.ini accordingly (change to prod mode, update log level..)
+
 ### Templates Enhancement
 
 You can easily enhance or change page rendering with changing element configurations and its template. There are 2 main parts you need to change to modify the way, how the page is rendered.
